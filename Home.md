@@ -23,6 +23,9 @@ pub enum PrimCmd {
 ## プロンプト
 `-p`オプションでプロンプトを非表示にする。
 
+bashなどのシェルにはinteractiveとnon-interactiveというのがあり、標準入出力が端末でない場合はnon-interactiveとしてプロンプトを表示しないようになっている。
+[Interactive Shells (Bash Reference Manual)](https://www.gnu.org/software/bash/manual/html_node/Interactive-Shells.html)
+
 ## シェルの終了
 シェルは通常ファイル終端を表すEOF(Ctrl-D)で終了するようになっている。したがってシェルにリダイレクトでファイルを渡したり、echoコマンドからパイプで標準入力につないでコマンドを渡すと、コマンド実行後即座に終了する。
 
